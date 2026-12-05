@@ -1,0 +1,14 @@
+Designator,Mid X(mm),Mid Y(mm),Rotation,Layer,Footprint
+C1,183.495,68.580,0,Top,CP_Radial_D6.3mm_P2.50mm
+C2,172.720,76.180,90,Top,CP_Radial_D6.3mm_P2.50mm
+C3,213.340,68.580,0,Top,CP_Radial_D6.3mm_P2.50mm
+C4,177.165,68.540,90,Top,C_Disc_D5.0mm_W2.5mm_P5.00mm
+C5,174.625,84.415,90,Top,C_Disc_D5.0mm_W2.5mm_P5.00mm
+C6,204.470,76.160,90,Top,C_Disc_D5.0mm_W2.5mm_P5.00mm
+D1,191.775,74.930,0,Top,LED_D3.0mm
+J1,41.275,3.500,0,Top,S100_Card_Edge_2x50_P3.175mm
+J2,50.480,121.890,90,Top,IDC-Header_2x25_P2.54mm_Vertical
+J3,134.130,121.890,90,Top,IDC-Header_2x20_P2.54mm_Vertical
+R1,194.945,69.850,0,Top,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+U1,182.540,83.850,0,Top,TO-220-3_Horizontal_TabDown_GndPad
+U2,212.540,83.850,0,Top,TO-220-3_Horizontal_TabDown_GndPad

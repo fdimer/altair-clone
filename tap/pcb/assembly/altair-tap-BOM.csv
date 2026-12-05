@@ -1,0 +1,10 @@
+Item,Designator,Qty,Value,Footprint
+1,"C1,C2,C3",3,47uF 25V,CP_Radial_D6.3mm_P2.50mm
+2,"C4,C5,C6",3,0.1uF,C_Disc_D5.0mm_W2.5mm_P5.00mm
+3,D1,1,LED: panel +5 V,LED_D3.0mm
+4,J1,1,S-100 card edge,S100_Card_Edge_2x50_P3.175mm
+5,J2,1,Cable A to the front panel J1,IDC-Header_2x25_P2.54mm_Vertical
+6,J3,1,Cable B to the front panel J2,IDC-Header_2x20_P2.54mm_Vertical
+7,R1,1,1k,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+8,U1,1,"7805 (panel 5V; flat, tab bolted to the ground pad)",TO-220-3_Horizontal_TabDown_GndPad
+9,U2,1,"7805 (VFD 5V; flat, tab bolted to the ground pad)",TO-220-3_Horizontal_TabDown_GndPad

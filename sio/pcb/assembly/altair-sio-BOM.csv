@@ -1,0 +1,48 @@
+Item,Designator,Qty,Value,Footprint
+1,"C1,C2,C3,C4",4,47uF 25V,CP_Radial_D6.3mm_P2.50mm
+2,"C9,C10",2,56pF,C_Disc_D5.0mm_W2.5mm_P5.00mm
+3,"C11,C12",2,22pF,C_Disc_D5.0mm_W2.5mm_P5.00mm
+4,"C101,C102,C103,C104,C105,C106,C107,C108,C109,C110,C111,C112,C113,C114,C115,C116,C117,C118,C119,C120,C121",21,0.1uF,C_Disc_D5.0mm_W2.5mm_P5.00mm
+5,"D1,D2",2,1N4742A 12V: NOT fitted for ATX,D_DO-41_SOD81_P10.16mm_Horizontal
+6,J1,1,S-100 card edge,S100_Card_Edge_2x50_P3.175mm
+7,J2,1,Port 0 baud: one jumper,PinHeader_2x08_P2.54mm_Vertical
+8,J3,1,Port 1 baud: one jumper,PinHeader_2x08_P2.54mm_Vertical
+9,J4,1,Port 0 interrupt: one jumper or none,PinHeader_2x09_P2.54mm_Vertical
+10,J5,1,Port 1 interrupt: one jumper or none,PinHeader_2x09_P2.54mm_Vertical
+11,J6,1,Port 0 RS-232 (PC 10-pin to DB-9 cable),IDC-Header_2x05_P2.54mm_Vertical
+12,J7,1,Port 1 RS-232 (PC 10-pin to DB-9 cable),IDC-Header_2x05_P2.54mm_Vertical
+13,J8,1,"Port 0 TTL: GND, TXD, RXD, +5V",PinHeader_1x04_P2.54mm_Vertical
+14,J9,1,"Port 1 TTL: GND, TXD, RXD, +5V",PinHeader_1x04_P2.54mm_Vertical
+15,JP1,1,"Port 0 RXD: 1-2 RS-232, 2-3 TTL",PinHeader_1x03_P2.54mm_Vertical
+16,JP2,1,"Port 0 CTS: 1-2 RS-232, 2-3 always on",PinHeader_1x03_P2.54mm_Vertical
+17,JP3,1,"Port 0 DCD: 1-2 RS-232, 2-3 always on",PinHeader_1x03_P2.54mm_Vertical
+18,JP4,1,"Port 1 RXD: 1-2 RS-232, 2-3 TTL",PinHeader_1x03_P2.54mm_Vertical
+19,JP5,1,"Port 1 CTS: 1-2 RS-232, 2-3 always on",PinHeader_1x03_P2.54mm_Vertical
+20,JP6,1,"Port 1 DCD: 1-2 RS-232, 2-3 always on",PinHeader_1x03_P2.54mm_Vertical
+21,"R1,R2,R3,R4,R5,R6,R7,R8",8,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+22,R11,1,0 (wire link) for ATX; 100 1W for +16 V,R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal
+23,R12,1,0 (wire link) for ATX; 100 1W for -16 V,R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal
+24,R28,1,10M,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+25,R29,1,1M,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+26,SW1,1,Address A2-A7 (ON = 1),SW_DIP_SPSTx06_Slide_9.78x17.42mm_W7.62mm_P2.54mm
+27,U1,1,"6850 (IC D), port 0",DIP-24_W15.24mm
+28,U2,1,"6850 (IC E), port 1",DIP-24_W15.24mm
+29,U3,1,74LS367 (IC A),DIP-16_W7.62mm
+30,U4,1,74LS367 (IC B),DIP-16_W7.62mm
+31,U5,1,74LS367 (IC C),DIP-16_W7.62mm
+32,U6,1,74LS30 (IC O),DIP-14_W7.62mm
+33,U7,1,74LS00 (IC P),DIP-14_W7.62mm
+34,U8,1,74LS04 (IC Q),DIP-14_W7.62mm
+35,U9,1,74LS04 (IC T),DIP-14_W7.62mm
+36,U10,1,74LS02 (IC U),DIP-14_W7.62mm
+37,U11,1,74LS73 (IC V),DIP-14_W7.62mm
+38,"U12,U13",2,74LS86 (new: address),DIP-14_W7.62mm
+39,U14,1,14702 / HD-4702 (IC F),DIP-16_W7.62mm
+40,U15,1,93L34 / 74LS259 (IC G),DIP-16_W7.62mm
+41,U16,1,74HC4060 (new; instead of U14/U15),DIP-16_W7.62mm
+42,U17,1,MC1488 (IC N),DIP-14_W7.62mm
+43,U18,1,"MC1489 (IC I), port 0",DIP-14_W7.62mm
+44,U19,1,"MC1489 (IC J), port 1",DIP-14_W7.62mm
+45,U20,1,7805 (VR1),TO-220-3_Vertical
+46,Y1,1,2.4576 MHz (CR1),Crystal_HC49-U_Vertical
+47,Y2,1,2.4576 MHz (for U16),Crystal_HC49-U_Vertical

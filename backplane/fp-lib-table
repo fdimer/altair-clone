@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "altair")(type "KiCad")(uri "${KIPRJMOD}/altair.pretty")(options "")(descr "Altair clone project footprints"))
+)

@@ -1,0 +1,30 @@
+# Checks the CPU card netlist for drive problems: every net with an IC output has exactly one driver (open-collector
+# 7406 outputs may share), every IC input is driven or pulled, and every card-edge input has a pull-up or a driver.
+import json, collections
+d = json.load(open('altair-cpu.net.json'))
+OUTS = {'74367': {3, 5, 7, 9, 11, 13}, '7474': {5, 6, 8, 9}, '7404': {2, 4, 6, 8, 10, 12}, '7406': {2, 4, 6, 8, 10, 12},
+        '7402': {1, 4, 10, 13}, '7400': {3, 6, 8, 11}, '74123': {4, 5, 12, 13}, '8212': {4, 6, 8, 10, 15, 17, 19, 21, 23},
+        '8080': {1, 25, 26, 27, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 15 * 0, 16, 17, 18, 19, 21, 24} | set(range(3, 11)),
+        '7805': {3}, 'OSC': {8}}
+OUTS['8080'] = {1, 3, 4, 5, 6, 7, 8, 9, 10, 16, 17, 18, 19, 21, 24, 25, 26, 27, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40}
+def kind(p): return p['sym'] if p['sym'] in OUTS else None
+drivers = collections.defaultdict(list); inputs = collections.defaultdict(list)
+for ref, p in d['parts'].items():
+    k = kind(p)
+    for pin, net in p['pins'].items():
+        if k and int(pin) in OUTS[k]: drivers[net].append(f'{ref}.{pin}')
+        elif k and ref.startswith('U'): inputs[net].append(f'{ref}.{pin}')
+problems = []
+for net, dr in drivers.items():
+    if len(dr) > 1 and net not in ('PHI1_12V', 'PHI2_12V') and not net.startswith('CD'):
+        problems.append(f'{net}: several drivers {dr}')
+pulled = {n for ref, p in d['parts'].items() if ref.startswith('R') for n in p['pins'].values()}
+edge = {n for n in d['parts']['J1']['pins'].values()}
+for net, ins in inputs.items():
+    if net in ('+5V', 'GND', '+12V', '-5V', '+8V') or net.startswith('NC_'): continue
+    if net not in drivers and net not in pulled and net not in edge and net not in ('OSC_A', 'Q_C1', 'Q_C2', 'Q_RC1', 'Q_RC2', 'CLK_SEL', 'PH1_DLY', 'POC_B', 'MD_STB', 'FF_PULL'):
+        problems.append(f'{net}: input(s) {ins} with no driver')
+# card-edge inputs (driven from the bus) that the card reads: report whether they have a pull-up here
+for net in sorted(n for n in edge if n not in drivers and n in inputs):
+    print(f'bus input {net:14s} read by {",".join(inputs[net]):30s} pull-up here: {"yes" if net in pulled else "no"}')
+print('\n'.join(problems) or 'no drive problems')

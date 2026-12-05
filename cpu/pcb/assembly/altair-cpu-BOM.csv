@@ -1,0 +1,46 @@
+Item,Designator,Qty,Value,Footprint
+1,"C1,C2,C7,C8,C101,C102,C103,C104,C105,C106,C107,C108,C109,C110,C111,C112,C113,C114,C115,C116,C117,C118,C119,C120",24,0.1uF,C_Disc_D5.0mm_W2.5mm_P5.00mm
+2,C3,1,0.01uF,C_Disc_D5.0mm_W2.5mm_P5.00mm
+3,C4,1,10pF,C_Disc_D5.0mm_W2.5mm_P5.00mm
+4,C5,1,100pF,C_Disc_D5.0mm_W2.5mm_P5.00mm
+5,C6,1,22pF,C_Disc_D5.0mm_W2.5mm_P5.00mm
+6,"C9,C10,C11,C12",4,47uF 25V,CP_Radial_D6.3mm_P2.50mm
+7,D1,1,1N4742A 12V: NOT fitted for ATX,D_DO-41_SOD81_P10.16mm_Horizontal
+8,D2,1,1N4733A 5.1V,D_DO-41_SOD81_P10.16mm_Horizontal
+9,J1,1,S-100 card edge,S100_Card_Edge_2x50_P3.175mm
+10,J2,1,Front panel: 8080 data D0-D7,PinHeader_2x05_P2.54mm_Vertical
+11,JP1,1,"Clock: 1-2 crystal, 2-3 can (new)",PinHeader_1x03_P2.54mm_Vertical
+12,Q1,1,2N3904 (C5410 on the drawing),TO-92_Inline
+13,"R1,R2,R3,R4,R5,R6,R7,R8,R17,R18,R19,R20,R21,R22,R23,R24,R25,R35,R36,R37,R39,R44",22,1k,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+14,"R9,R10,R11,R12,R13,R14,R15,R16,R42",9,4.7k,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+15,"R26,R27",2,47k,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+16,R28,1,20k,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+17,"R29,R30,R32,R33",4,470,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+18,"R38,R40",2,330,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+19,"R41,R47",2,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+20,R43,1,560,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+21,R45,1,220 1W,R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal
+22,R46,1,0 (wire link) for ATX; 33 2W for +16 V,R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal
+23,RV1,1,10k trim (PHI1 width),Potentiometer_Bourns_3296W_Vertical
+24,RV2,1,5k trim (PHI2 width),Potentiometer_Bourns_3296W_Vertical
+25,U1,1,8080A (IC A),DIP-40_W15.24mm
+26,U2,1,8212 (IC K),DIP-24_W15.24mm
+27,U3,1,74LS367 (IC B),DIP-16_W7.62mm
+28,U4,1,74LS367 (IC C),DIP-16_W7.62mm
+29,U5,1,74LS367 (IC D),DIP-16_W7.62mm
+30,U6,1,74LS367 (IC E),DIP-16_W7.62mm
+31,U7,1,74LS367 (IC F),DIP-16_W7.62mm
+32,U8,1,74LS367 (IC G),DIP-16_W7.62mm
+33,U9,1,74LS367 (IC H),DIP-16_W7.62mm
+34,U10,1,74LS367 (IC I),DIP-16_W7.62mm
+35,U11,1,74LS367 (IC J),DIP-16_W7.62mm
+36,U12,1,74LS74 (IC L),DIP-14_W7.62mm
+37,U13,1,74LS04 (IC M),DIP-14_W7.62mm
+38,U14,1,7406 (IC N),DIP-14_W7.62mm
+39,U15,1,74LS02 (IC O),DIP-14_W7.62mm
+40,U16,1,7404 (IC P),DIP-14_W7.62mm
+41,U17,1,74LS123 (IC Q),DIP-16_W7.62mm
+42,U18,1,74LS00 (IC R),DIP-14_W7.62mm
+43,U19,1,"7805 (IC S), on a heatsink",TO-220-3_Vertical
+44,U20,1,"2 MHz oscillator, optional (new)",Oscillator_DIP-14
+45,Y1,1,2.000 MHz,Crystal_HC49-U_Vertical

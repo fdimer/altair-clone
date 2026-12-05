@@ -1,0 +1,30 @@
+Item,Designator,Qty,Value,Footprint,Description,Manufacturer part,Mount type,Assemble
+1,C1,1,1000uF 16V,CP_Radial_D10.0mm_P5.00mm,1000uF 16V,,THT,NO (fitted by owner)
+2,"C2,C3",2,220uF 25V,CP_Radial_D8.0mm_P3.50mm,220uF 25V,,THT,NO (fitted by owner)
+3,"C4,C5,C6,C7,C8,C9,C10,C11",8,0.1uF,C_Disc_D5.0mm_W2.5mm_P5.00mm,0.1uF,,THT,NO (fitted by owner)
+4,D1,1,+8V (after its fuse),LED_D3.0mm,+8V (after its fuse),,THT,NO (fitted by owner)
+5,D2,1,+16V (after its fuse),LED_D3.0mm,+16V (after its fuse),,THT,NO (fitted by owner)
+6,D3,1,-16V (after its fuse),LED_D3.0mm,-16V (after its fuse),,THT,NO (fitted by owner)
+7,F1,1,T6.3A,Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open,T6.3A,,THT,NO (fitted by owner)
+8,F2,1,T1A,Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open,T1A,,THT,NO (fitted by owner)
+9,F3,1,T0.5A,Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open,T0.5A,,THT,NO (fitted by owner)
+10,J1,1,"ATX breakout (+12, GND, -12, GND)","TerminalBlock_Phoenix_MKDS-1,5-4_1x04_P5.00mm_Horizontal","ATX breakout (+12, GND, -12, GND)",,THT,NO (fitted by owner)
+11,J2,1,S-100 slot,S100_Edge_2x50_P3.175mm_Row6.35mm,"S-100 card edge connector, 100 contacts (2x50), 0.125 in pitch, 0.250 in row spacing, through hole, solder tails 0.062 in card",EDAC 346-100-520-202 or equivalent with 0.250 in row spacing,THT,YES
+12,J3,1,S-100 slot,S100_Edge_2x50_P3.175mm_Row6.35mm,"S-100 card edge connector, 100 contacts (2x50), 0.125 in pitch, 0.250 in row spacing, through hole, solder tails 0.062 in card",EDAC 346-100-520-202 or equivalent with 0.250 in row spacing,THT,YES
+13,J4,1,S-100 slot,S100_Edge_2x50_P3.175mm_Row6.35mm,"S-100 card edge connector, 100 contacts (2x50), 0.125 in pitch, 0.250 in row spacing, through hole, solder tails 0.062 in card",EDAC 346-100-520-202 or equivalent with 0.250 in row spacing,THT,YES
+14,J5,1,S-100 slot,S100_Edge_2x50_P3.175mm_Row6.35mm,"S-100 card edge connector, 100 contacts (2x50), 0.125 in pitch, 0.250 in row spacing, through hole, solder tails 0.062 in card",EDAC 346-100-520-202 or equivalent with 0.250 in row spacing,THT,YES
+15,J6,1,S-100 slot,S100_Edge_2x50_P3.175mm_Row6.35mm,"S-100 card edge connector, 100 contacts (2x50), 0.125 in pitch, 0.250 in row spacing, through hole, solder tails 0.062 in card",EDAC 346-100-520-202 or equivalent with 0.250 in row spacing,THT,YES
+16,J7,1,S-100 slot,S100_Edge_2x50_P3.175mm_Row6.35mm,"S-100 card edge connector, 100 contacts (2x50), 0.125 in pitch, 0.250 in row spacing, through hole, solder tails 0.062 in card",EDAC 346-100-520-202 or equivalent with 0.250 in row spacing,THT,YES
+17,J8,1,S-100 slot,S100_Edge_2x50_P3.175mm_Row6.35mm,"S-100 card edge connector, 100 contacts (2x50), 0.125 in pitch, 0.250 in row spacing, through hole, solder tails 0.062 in card",EDAC 346-100-520-202 or equivalent with 0.250 in row spacing,THT,YES
+18,J9,1,S-100 slot,S100_Edge_2x50_P3.175mm_Row6.35mm,"S-100 card edge connector, 100 contacts (2x50), 0.125 in pitch, 0.250 in row spacing, through hole, solder tails 0.062 in card",EDAC 346-100-520-202 or equivalent with 0.250 in row spacing,THT,YES
+19,J10,1,"to buck U1: IN+, IN-, OUT+, OUT-","TerminalBlock_Phoenix_MKDS-1,5-4_1x04_P5.00mm_Horizontal","to buck U1: IN+, IN-, OUT+, OUT-",,THT,NO (fitted by owner)
+20,J11,1,to front panel: rail monitor,PinHeader_1x08_P2.54mm_Vertical,to front panel: rail monitor,,THT,NO (fitted by owner)
+21,R1,1,1k,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,1k,,THT,NO (fitted by owner)
+22,"R2,R3",2,2.2k,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,2.2k,,THT,NO (fitted by owner)
+23,R4,1,0.01R 2W (FUKUSHIMA metal plate),R_Box_L13.0mm_W4.0mm_P10.00mm,0.01R 2W (FUKUSHIMA metal plate),,THT,NO (fitted by owner)
+24,"R5,R6,R7",3,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,10k,,THT,NO (fitted by owner)
+25,TP1,1,+8V,TestPoint_Loop_D2.50mm_Drill1.0mm,+8V,,THT,NO (fitted by owner)
+26,TP2,1,+16V,TestPoint_Loop_D2.50mm_Drill1.0mm,+16V,,THT,NO (fitted by owner)
+27,TP3,1,-16V,TestPoint_Loop_D2.50mm_Drill1.0mm,-16V,,THT,NO (fitted by owner)
+28,TP4,1,GND,TestPoint_Loop_D2.50mm_Drill1.0mm,GND,,THT,NO (fitted by owner)
+29,U2,1,INA219 breakout (I2C 0x40),PinSocket_1x06_P2.54mm_Vertical,INA219 breakout (I2C 0x40),,THT,NO (fitted by owner)

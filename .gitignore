@@ -1,0 +1,6 @@
+__pycache__/
+*.dsn
+*.ses
+**/pcb/logs/
+fp/ref/
+*.kicad_prl
