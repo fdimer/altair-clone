@@ -30,7 +30,9 @@ them. The PCB is in `pcb/`, built like the CPU and memory cards' (`board.py`, `r
   nothing.
 - **RS-232:** each port has a 10-pin header wired like a PC motherboard serial header (1 DCD, 2 RXD, 3 TXD, 4 DTR,
   5 GND, 7 RTS, 8 CTS), so a common 10-pin-to-DB-9 bracket cable fits. DTR carries the same signal as RTS.
-  For the Qume (DB-25) use a DB-9 to DB-25 adapter.
+  The bracket's DB-9 is wired as a PC's (DTE). The Wyse WY-55's MODEM port (DB-25 socket) is DTE too, so use a
+  **null-modem** DB-9 socket to DB-25 plug cable (TXD and RXD crossed, ground to pin 7); a straight adapter won't work
+  there. Set the terminal to 9600 8N1, and tie CTS and DCD on (JP2/JP3 or JP5/JP6 at 2-3).
 - **TTL:** a 4-pin header per port (GND, TXD, RXD, +5 V), with a 10k pull-up on RXD, for the Minitel's 5 V serial
   socket. JP1 (port 0) and JP4 (port 1): RXD from RS-232 (1-2) or TTL (2-3).
 - **CTS and DCD:** the 6850 won't transmit without CTS and DCD. JP2/JP3 (port 0) and JP5/JP6 (port 1): 1-2 takes

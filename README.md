@@ -13,3 +13,7 @@ folder has its generator scripts, KiCad schematic and PCB, Gerbers, BOM and a RE
 | `tap/` | bus tap card: the bus to the front panel's two ribbon cables, and its 7805s |
 
 The MITS schematic scans used as references are not included.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE). Built with Claude.
